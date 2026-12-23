@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://deskflowfl-crypto.github.io/no-trace-ai/sitemap.xml
