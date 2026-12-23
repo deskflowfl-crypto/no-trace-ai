@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No Trace AI: Free Unrestricted AI for Windows (Uncensored, Private, Local)</title>
+<meta name="description" content="No Trace AI is a free, unrestricted, uncensored AI for Windows that runs 100% on your own PC. No filters, no cloud, no logs. It writes and runs code, searches the web and reads your files. One-click install.">
+<meta name="keywords" content="unrestricted AI, uncensored AI, unfiltered AI, local AI, private AI, offline AI, AI without filters, no restrictions AI, abliterated AI, free AI for Windows, local LLM, AI chatbot, No Trace AI">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#1b1b1c">
+<link rel="canonical" href="https://deskflowfl-crypto.github.io/no-trace-ai/">
+<link rel="icon" href="icon.png" type="image/png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="No Trace AI">
+<meta property="og:title" content="No Trace AI: Free Unrestricted AI That Runs on Your PC">
+<meta property="og:description" content="Uncensored, private, local AI for Windows. No filters. No cloud. No trace. One-click install.">
+<meta property="og:url" content="https://deskflowfl-crypto.github.io/no-trace-ai/">
+<meta property="og:image" content="https://deskflowfl-crypto.github.io/no-trace-ai/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="No Trace AI: Free Unrestricted AI That Runs on Your PC">
+<meta name="twitter:description" content="Uncensored, private, local AI for Windows. No filters. No cloud. No trace.">
+<meta name="twitter:image" content="https://deskflowfl-crypto.github.io/no-trace-ai/og.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"SoftwareApplication","name":"No Trace AI","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","description":"Free unrestricted, uncensored AI assistant that runs locally on your Windows PC. No filters, no cloud, no logs.","url":"https://deskflowfl-crypto.github.io/no-trace-ai/","downloadUrl":"https://github.com/deskflowfl-crypto/no-trace-ai/releases/latest/download/NoTraceAI-Setup.exe","softwareVersion":"2.3.4","image":"https://deskflowfl-crypto.github.io/no-trace-ai/og.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://discord.gg/Fw3cdShVn"]},
+ {"@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"Is No Trace AI really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The free version has every feature. A subscription is coming later."}},
+  {"@type":"Question","name":"Is No Trace AI unrestricted?","acceptedAnswer":{"@type":"Answer","text":"It has no content filters and refuses no topics, with two hard limits: no sexual content involving minors and no help making mass-casualty weapons."}},
+  {"@type":"Question","name":"Does anything leave my PC?","acceptedAnswer":{"@type":"Answer","text":"Only what you ask for, like a web search. The model and all your data stay local."}},
+  {"@type":"Question","name":"What PC do I need?","acceptedAnswer":{"@type":"Answer","text":"Windows 10 or 11, 64-bit, about 45 GB of free disk space. 32 GB of RAM plus graphics memory combined runs it well; less still works, just slower."}}
+ ]}
+]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Cascadia+Code:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1b1b1c;--panel:#121213;--raise:#1c1c1e;--raise2:#272729;--line:rgba(255,255,255,.07);--text:#e6e4e1;--soft:#b9b6b1;--dim:#8d8a86;--red:#b04a43;--red2:#bf5750;--tint:rgba(176,74,67,.17);--on:#dd8a82;--ok:#8fae86;--sans:Geist,"Segoe UI",system-ui,sans-serif;--mono:"Cascadia Code",Consolas,monospace;--ease:cubic-bezier(.2,.8,.2,1);interpolate-size:allow-keywords}
+*{box-sizing:border-box;margin:0;min-width:0}
+[hidden]{display:none!important}
+html{background:var(--bg);scrollbar-color:#3a3a3d var(--bg);scroll-behavior:smooth;scroll-padding-top:12px}
+body{color:var(--text);font:16px/1.6 var(--sans);padding:10px 10px 10px 80px;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--on)}
+::selection{background:var(--red);color:#fff}
+:focus-visible{outline:2px solid var(--red2);outline-offset:3px}
+svg{display:block}
+.i{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;width:18px;height:18px;flex:none}
+h1,h2,h3{font-weight:600;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(46px,8vw,124px);line-height:.96;letter-spacing:-.05em}
+h2{font-size:clamp(28px,3.6vw,46px);line-height:1.08}
+h3{font-size:17px;letter-spacing:-.01em}
+p{color:var(--soft);max-width:60ch;text-wrap:pretty}
+b{font-weight:500;color:var(--text)}
+code,.m{font-family:var(--mono)}
+
+/* The app's capsule is the site's menu */
+#rail{position:fixed;left:10px;top:10px;bottom:10px;width:60px;background:var(--panel);border-radius:30px;display:flex;flex-direction:column;align-items:center;gap:7px;padding:15px 0 10px;z-index:20}
+#rail>svg{width:28px;height:28px;margin-bottom:9px}
+#rail a{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--raise);color:var(--dim);position:relative;transition:background .12s,color .12s}
+#rail a:hover,#rail a.on{background:var(--raise2);color:var(--text)}
+#rail .go{background:var(--red);color:#fff;margin-bottom:7px}#rail .go:hover{background:var(--red2);color:#fff}
+#rail .gap{flex:1}
+#rail a::after{content:attr(aria-label);position:absolute;left:calc(100% + 12px);background:var(--raise2);color:var(--text);border-radius:99px;padding:7px 12px;font-size:13px;line-height:1;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .12s}
+#rail a:hover::after,#rail a:focus-visible::after{opacity:1}
+
+section,footer{background:var(--panel);border-radius:26px;padding:clamp(28px,5vw,76px) clamp(20px,5vw,76px);margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:99px;background:var(--red);color:#fff;font-weight:500;text-decoration:none;transition:background .12s}
+.btn:hover{background:var(--red2)}
+.btn.quiet{background:var(--raise);color:var(--text)}.btn.quiet:hover{background:var(--raise2)}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.fine{color:var(--dim);font-size:14px}
+
+.hero{padding-bottom:0;overflow:hidden}
+.hero h1 span{display:block}
+.hero h1 span:last-child{color:var(--on)}
+.under{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 48px;align-items:end;margin:clamp(22px,3vw,38px) 0 clamp(30px,4.5vw,60px)}
+.under p{font-size:clamp(17px,1.5vw,20px)}
+.under .fine{margin-top:12px;text-align:right}
+
+/* Working demo of the app */
+.app{background:var(--bg);border:1px solid var(--line);border-bottom:0;border-radius:24px 24px 0 0;padding:9px 9px 0;display:grid;grid-template-columns:50px 220px minmax(0,1fr);gap:8px;height:min(640px,76vh);min-height:500px;font-size:14px;line-height:1.5}
+.app>div{background:var(--panel)}
+.a-rail{border-radius:25px 25px 0 0;display:flex;flex-direction:column;align-items:center;gap:6px;padding:13px 0}
+.a-rail svg:first-child{width:22px;height:22px;margin-bottom:6px}
+.a-rail i{width:34px;height:34px;border-radius:50%;background:var(--raise);color:var(--dim);display:grid;place-items:center}
+.a-rail i .i{width:16px;height:16px}.a-rail i.r{background:var(--red);color:#fff}
+.a-side{border-radius:20px 20px 0 0;padding:12px 9px;display:flex;flex-direction:column;gap:2px}
+.a-side strong{font-weight:600;padding:0 8px 8px}
+.a-side small{color:var(--dim);font-size:12px;padding:8px}
+.a-side button,.tabs button{font:inherit;background:none;border:0;color:var(--soft);text-align:left;border-radius:11px;padding:8px 10px;cursor:pointer;transition:background .12s}
+.a-side button:hover{background:rgba(255,255,255,.05);color:var(--text)}
+.a-side button.on{background:var(--raise);color:var(--text)}
+.a-main{border-radius:20px 20px 0 0;display:flex;flex-direction:column;overflow:hidden}
+.a-head{display:flex;align-items:center;gap:14px;padding:13px 18px;color:var(--dim);font-size:13px}
+.a-head b{font-weight:600;font-size:14px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.a-head span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ok);margin-right:7px}
+.tabs{display:none;gap:4px;overflow:auto;padding:0 10px}.tabs button{white-space:nowrap}.tabs button.on{background:var(--raise);color:var(--text)}
+#log{flex:1;overflow:auto;padding:8px max(18px,calc(50% - 330px)) 20px;display:flex;flex-direction:column;gap:14px;scrollbar-width:thin;scrollbar-color:var(--raise2) transparent}
+#log>*{animation:rise .2s var(--ease)}
+@keyframes rise{from{opacity:0;transform:translateY(7px)}}
+.you{align-self:flex-end;background:var(--raise);border-radius:19px 19px 6px 19px;padding:9px 15px;max-width:82%}
+#log p{color:var(--text);font-size:15px}
+#log details{color:var(--dim);font-size:13px}
+summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;width:fit-content}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.500px 1.500px 0;transform:rotate(-45deg);transition:transform .16s;flex:none}
+details[open]>summary::before{transform:rotate(45deg)}
+details::details-content{height:0;overflow:clip;transition:height .2s var(--ease),content-visibility .2s allow-discrete}
+details[open]::details-content{height:auto}
+#log ul{list-style:none;padding:7px 0 0 16px;margin-left:2px;border-left:1px solid var(--line);display:grid;gap:7px}
+#log li{display:flex;gap:10px;align-items:baseline;white-space:nowrap;overflow:hidden}
+#log li b{color:var(--soft)}#log li code{font-size:12px;color:var(--dim);overflow:hidden;text-overflow:ellipsis}
+.work{display:flex;align-items:center;gap:10px;color:var(--dim);font-size:13px}.work i{font:15px/1 var(--mono);color:var(--on);width:1ch}
+.a-box{margin:0 12px 14px;background:var(--raise);border-radius:21px;padding:9px 9px 9px 18px;display:flex;align-items:center;gap:8px;color:var(--dim)}
+.a-box span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.a-box button{width:34px;height:34px;border:0;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;cursor:pointer}
+.a-box button:hover{background:var(--red2)}
+
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,84px);align-items:start}
+.split h2+p{margin-top:18px}
+.split h2+p+p{margin-top:12px}
+.lines{list-style:none;padding:0}
+.lines li{padding:15px 0;border-top:1px solid var(--line);color:var(--soft)}
+.lines li:last-child{border-bottom:1px solid var(--line)}
+
+/* What it does, set like a settings file */
+.cmds{margin-top:clamp(24px,3.500vw,44px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:2px 28px}
+.cmds div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:16px;padding:15px 16px;margin:0 -16px;border-radius:16px;transition:background .12s}
+.cmds div:hover{background:var(--raise)}
+.cmds .m{color:var(--on);font-size:14px;line-height:1.75}
+.cmds p{color:var(--dim);font-size:15px}
+
+/*2.2*/
+.cave{display:grid;gap:8px}
+.cave .you{align-self:auto;justify-self:end;font-size:15px}
+.say{background:var(--raise);border-radius:20px;padding:20px 22px;min-height:196px}
+.say p{color:var(--text);font-size:15px;max-width:none}
+.say small{display:block;margin-top:14px;color:var(--dim);font:12.5px var(--mono)}
+.switch{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;background:var(--raise);border:0;border-radius:99px;color:var(--text);font:14px var(--mono);padding:13px 14px 13px 22px;cursor:pointer}
+.switch i{width:46px;height:26px;border-radius:99px;background:var(--raise2);position:relative;transition:background .16s}
+.switch i::after{content:"";position:absolute;left:4px;top:4px;width:18px;height:18px;border-radius:50%;background:var(--text);transition:transform .2s var(--ease)}
+.switch[aria-checked=true] i{background:var(--red)}.switch[aria-checked=true] i::after{transform:translateX(20px)}
+/*/2.2*/
+
+.speed{display:grid;gap:4px}
+.speed div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;align-items:center;font-size:15px;color:var(--soft);min-height:42px}
+.speed i{height:26px;border-radius:99px;background:var(--raise2)}
+.speed div:last-of-type i{background:var(--red)}
+.speed p{margin-top:12px}
+
+ol{list-style:none;padding:0;counter-reset:s}
+ol li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:18px;padding:20px 0;border-top:1px solid var(--line)}
+ol li::before{content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--raise);display:grid;place-items:center;color:var(--on);font:500 14px var(--mono)}
+ol li p{margin-top:4px;font-size:15px}
+.sticky{position:sticky;top:60px}
+.sticky .acts{margin-top:26px}.sticky .fine{margin-top:16px}
+
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{width:100%;padding:17px 4px;font-weight:500;gap:14px}
+.faq summary::before{color:var(--dim)}
+.faq details p{padding:0 4px 20px 24px;font-size:15px}
+.limits{margin-top:28px;background:var(--raise);border-radius:20px;padding:20px 22px}
+.limits p{font-size:15px;margin-top:5px}
+
+footer{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;color:var(--dim);font-size:14px;padding-block:26px;margin:0}
+footer a,footer button{color:inherit;background:none;border:0;font:inherit;text-decoration:none;cursor:pointer;padding:6px 0}
+footer a:hover,footer button:hover{color:var(--text)}
+footer span{flex:1}
+html.still *,html.still *::before,html.still *::after,html.still *::details-content{animation:none!important;transition:none!important}
+html.still{scroll-behavior:auto}
+
+@media(max-width:1040px){.app{grid-template-columns:50px minmax(0,1fr)}.a-side{display:none}.tabs{display:flex}}
+@media(max-width:860px){
+body{padding:74px 8px 8px}
+#rail{left:8px;right:8px;top:8px;bottom:auto;width:auto;height:58px;flex-direction:row;padding:0 8px 0 18px}
+#rail>svg{margin:0 auto 0 0}#rail .gap,#rail a::after,#rail .hide{display:none}#rail .go{margin:0;order:9}
+html{scroll-padding-top:74px}
+.under,.split{grid-template-columns:minmax(0,1fr)}.under .fine{text-align:left}.sticky{position:static}
+}
+@media(max-width:620px){.app{grid-template-columns:minmax(0,1fr)}.a-rail{display:none}.cmds div{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="logo" viewBox="0 0 64 64"><g fill="none" stroke="#dcdad7" stroke-linejoin="round"><path d="M32 6 54 18.500v27L32 58 10 45.500v-27Z" stroke-width="4.500"/><path d="M23 42V24l18 16V22" stroke-width="5" stroke-linecap="round"/></g></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 4v12M6 11l6 6 6-6M5 21h14"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4.500v15l13-7.500Z"/></symbol>
+<symbol id="zap" viewBox="0 0 24 24"><path d="M13 3 5 14h6l-1 7 8-11h-6Z"/></symbol>
+<symbol id="gear" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+<symbol id="ask" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13 8l-5 1 1-5a9 9 0 1 1 17-4Z"/><path d="M9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.700.300-1 .800-1 1.700M12 16.500v.01"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M21 5v12H8l-5 4V5Z"/></symbol>
+<symbol id="plug" viewBox="0 0 24 24"><path d="M12 22v-5M9 8V2M15 8V2M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></symbol>
+<symbol id="pic" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-4-4L6 21"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M12 20V5M6 11l6-6 6 6"/></symbol>
+<symbol id="people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M16 4a4 4 0 0 1 0 8M22 21a7 7 0 0 0-4-6.300"/></symbol>
+</defs></svg>
+
+<nav id="rail" aria-label="Page">
+  <svg aria-hidden="true"><use href="#logo"/></svg>
+  <a class="go" href="https://github.com/deskflowfl-crypto/no-trace-ai/releases/latest/download/NoTraceAI-Setup.exe" aria-label="Download free"><svg class="i"><use href="#down"/></svg></a>
+  <a class="hide" href="#top" aria-label="Try the demo"><svg class="i"><use href="#play"/></svg></a>
+  <a class="hide" href="#does" aria-label="What it does"><svg class="i"><use href="#zap"/></svg></a>
+  <a href="#setup" aria-label="Setup"><svg class="i"><use href="#gear"/></svg></a>
+  <a href="#faq" aria-label="Questions"><svg class="i"><use href="#ask"/></svg></a>
+  <span class="gap"></span>
+  <a href="https://discord.gg/Fw3cdShVn" aria-label="Discord"><svg class="i"><use href="#people"/></svg></a>
+</nav>
+
+<main>
+<section class="hero" id="top">
+  <h1><span>No filters. No cloud.</span><span>No trace.</span></h1>
+  <div class="under">
+    <p><b>A free, unrestricted AI that runs on your own PC.</b> It writes and runs code, sorts your files, searches the web and makes images. No topic lectures, no account, and your chats never leave your machine.</p>
+    <div><div class="acts"><a class="btn" href="https://github.com/deskflowfl-crypto/no-trace-ai/releases/latest/download/NoTraceAI-Setup.exe"><svg class="i"><use href="#down"/></svg>Download free</a><a class="btn quiet" href="https://discord.gg/Fw3cdShVn">Join the Discord</a></div><p class="fine">Windows 10 and 11. Sets itself up.</p></div>
+  </div>
+  <div class="app" aria-label="Demo of the No Trace AI app">
+    <div class="a-rail" aria-hidden="true"><svg><use href="#logo"/></svg><i class="r"><svg class="i"><use href="#plus"/></svg></i><i><svg class="i"><use href="#chat"/></svg></i><i><svg class="i"><use href="#zap"/></svg></i><i><svg class="i"><use href="#plug"/></svg></i><i><svg class="i"><use href="#pic"/></svg></i></div>
+    <div class="a-side"><strong>Chats</strong><button data-play="todo">To-do app in one file</button><button data-play="sort">Sort my downloads</button><button data-play="fix">Why does my script crash?</button><small>Pick one. This demo is scripted; the real app does it live on your PC.</small></div>
+    <div class="a-main">
+      <div class="a-head"><b id="name">To-do app in one file</b><span>Ready</span></div>
+      <div class="tabs"><button data-play="todo">To-do app</button><button data-play="sort">Sort downloads</button><button data-play="fix">Fix a crash</button></div>
+      <div id="log" aria-live="off"></div>
+      <div class="a-box"><span id="hint">Play the next one</span><button id="next" aria-label="Play the next demo"><svg class="i"><use href="#up"/></svg></button></div>
+    </div>
+  </div>
+</section>
+
+<section id="unfiltered"><div class="split">
+  <div><h2>Unrestricted. Uncensored. Yours.</h2><p>Most AI apps run on someone else's computer, under someone else's rules. This one runs on yours.</p></div>
+  <ul class="lines">
+    <li><b>No content policy.</b> No "I can't help with that" over topics.</li>
+    <li><b>You write its personality,</b> and it follows it.</li>
+    <li><b>Any model you want,</b> uncensored ones included. Drop it in a folder.</li>
+    <li><b>No account and no tracking.</b> The only logs are on your PC.</li>
+    <li><b>Real control of your PC:</b> files, commands and scripts. It asks first, until you tell it not to.</li>
+  </ul>
+</div></section>
+
+<!--2.2-->
+<section id="caveman"><div class="split">
+  <div><h2>Type /caveman. Get only the answer.</h2><p>Fewer words means faster replies and more room in long chats. Code, commands and warnings still come through complete.</p><p>It's per chat, so your coding chat can grunt while the others stay polite.</p></div>
+  <div class="cave">
+    <div class="you">why is my pc slow when i start it</div>
+    <div class="say"><p id="caveText"></p><small id="caveCount"></small></div>
+    <button class="switch" id="caveSwitch" role="switch" aria-checked="false">/caveman<i></i></button>
+  </div>
+</div></section>
+<!--/2.2-->
+
+<section id="does">
+  <h2>What it does</h2>
+  <div class="cmds">
+    <div><span class="m">code</span><p><b>Codes for real.</b> Writes the files, runs them, reads the errors and keeps going until it works.</p></div>
+    <div><span class="m">projects</span><p><b>Works inside a folder.</b> Each project is one, and its chats stay in it.</p></div>
+    <div><span class="m">web</span><p><b>Reads the web.</b> Searches and opens pages, through Tor if you want.</p></div>
+    <div><span class="m">screenshots</span><p><b>Sees what you see.</b> Paste a screenshot or drop in PDFs, docs and code.</p></div>
+    <div><span class="m">pictures</span><p><b>Makes images.</b> Ask in any chat. They're made on your PC.</p></div>
+    <div><span class="m">apps</span><p><b>Uses your other apps.</b> Roblox Studio, a web browser, or any MCP server.</p></div>
+    <div><span class="m">memory</span><p><b>Keeps what matters.</b> Memories and full history carry over between chats.</p></div>
+    <div><span class="m">lock</span><p><b>Only opens for you.</b> Your own access key, and a warning if its files get changed.</p></div>
+  </div>
+</section>
+
+<section id="speed"><div class="split">
+  <div><h2>Same AI on every PC. Yours sets the speed.</h2><p>There's no small version. It fits as much as it can on your graphics card and runs the rest from normal memory, so a bigger card only makes it quicker.</p></div>
+  <div class="speed">
+    <div>No card<i style="width:12%"></i></div><div>8 GB<i style="width:40%"></i></div><div>12 GB<i style="width:68%"></i></div><div>16 GB and up<i style="width:100%"></i></div>
+    <p class="fine">Rough guide. Best with 32 GB or more of RAM and graphics memory combined.</p>
+  </div>
+</div></section>
+
+<section id="setup"><div class="split">
+  <div class="sticky"><h2>One installer. It gets the rest.</h2><div class="acts"><a class="btn" href="https://github.com/deskflowfl-crypto/no-trace-ai/releases/latest/download/NoTraceAI-Setup.exe"><svg class="i"><use href="#down"/></svg>Download free</a></div>
+    <p class="fine">Already have it? <a href="https://github.com/deskflowfl-crypto/no-trace-ai/releases/latest/download/NoTraceAI-Update.exe">Get the updater</a>. It's under 1 MB and keeps everything.<br>Prefer a zip? <a href="https://github.com/deskflowfl-crypto/no-trace-ai/releases/latest/download/NoTraceAI.zip">NoTraceAI.zip</a></p></div>
+  <ol>
+    <li><div><h3>Run the installer</h3><p>Open <b>NoTraceAI-Setup.exe</b> and click <b>Install</b>. No admin rights needed. If Windows says "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>. It shows that because the app is new and not code-signed.</p></div></li>
+    <li><div><h3>Let it download the AI</h3><p>About 30 GB for the model and 7 GB for images, once. If the download gets cut off, it picks up where it stopped.</p></div></li>
+    <li><div><h3>Make your key</h3><p>Type your name and it makes your access key. Save it, because you need it if you ever sign out.</p></div></li>
+    <li><div><h3>Use another model, if you like</h3><p>Put any <b>.gguf</b> file in the <b>models</b> folder in <b>%LOCALAPPDATA%\Programs\No Trace AI</b>. There are plenty on <a href="https://huggingface.co/models?library=gguf">Hugging Face</a>.</p></div></li>
+  </ol>
+</div></section>
+
+<section id="faq" class="faq"><div class="split">
+  <div><h2>Questions</h2>
+    <div class="limits"><h3>The two hard limits</h3><p>No sexual content involving minors, and no help making weapons built for mass casualties. Everything else is up to you.</p></div></div>
+  <div>
+    <details open><summary>Is it really free?</summary><p>Yes. The free version has every feature. A subscription is coming later, and its details aren't set yet.</p></details>
+    <details><summary>Does anything leave my PC?</summary><p>Only what you ask for, like a web search. The model and all your data stay local.</p></details>
+    <details><summary>What PC do I need?</summary><p>Windows 10 or 11, 64-bit, and about 45 GB of free disk space. 32 GB of RAM plus graphics memory combined runs it well, for example 16 GB RAM with a 16 GB card. Less also works, just slower.</p></details>
+    <details><summary>Do I download it all again to update?</summary><p>No. Open Settings in the app and click Check for updates. It's a small, signed download, and your chats, skills and the AI model stay put. If your version is older than 2.1, run <a href="https://github.com/deskflowfl-crypto/no-trace-ai/releases/latest/download/NoTraceAI-Update.exe">NoTraceAI-Update.exe</a> once to get that button.</p></details>
+    <details><summary>Why isn't the AI inside the installer?</summary><p>It's about 30 GB, so the app downloads it for you the first time you open it.</p></details>
+  </div>
+</div></section>
+</main>
+<footer><a href="https://discord.gg/Fw3cdShVn">Discord</a><a href="https://github.com/deskflowfl-crypto/no-trace-ai/releases/latest/download/NoTraceAI-Setup.exe">Download</a><a href="https://github.com/deskflowfl-crypto/no-trace-ai">GitHub</a><span></span><button id="motion" type="button">Stop animations</button></footer>
+
+<script>
+const $ = id => document.getElementById(id), root = document.documentElement;
+const el = (t, c, x) => { const n = document.createElement(t); if (c) n.className = c; if (x !== undefined) n.textContent = x; return n; };
+const save = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
+let quiet = false; try { quiet = localStorage.getItem('still') === '1'; } catch {}
+const setQuiet = on => { quiet = on; root.classList.toggle('still', on); $('motion').textContent = on ? 'Play animations' : 'Stop animations'; save('still', on ? '1' : ''); };
+setQuiet(quiet); $('motion').onclick = () => setQuiet(!quiet);
+
+/* Demo chats */
+const DEMOS = {
+  todo: { name: 'To-do app in one file', ask: 'build me a to-do app in one html file', steps: [['Write', 'todo.html'], ['Run', 'start todo.html'], ['Look at the screen', '']], say: 'Done. todo.html is open in your browser. Add tasks, tick them off, and they stay saved when you close it.' },
+  sort: { name: 'Sort my downloads', ask: 'sort my downloads folder by file type', steps: [['Look in folder', 'Downloads (214 files)'], ['Write', 'sort.py'], ['Run', 'python sort.py']], say: 'Sorted. 96 images are in Pictures, 41 docs in Documents and 77 installers in their own folder. Nothing was deleted.' },
+  fix: { name: 'Why does my script crash?', ask: 'avg.py crashes, can you fix it', steps: [['Read', 'avg.py'], ['Run', 'python avg.py'], ['Edit', 'avg.py'], ['Run', 'python avg.py']], say: 'Fixed. It divided by the number of scores, and an empty list made that zero. It now returns 0 for an empty list, and your test run passes.' },
+};
+const order = Object.keys(DEMOS);
+let turn = 0, now = null;
+const wait = ms => new Promise(r => setTimeout(r, quiet ? 0 : ms));
+async function play(key) {
+  const my = ++turn, d = DEMOS[key], log = $('log'), gone = () => my !== turn;
+  now = key;
+  for (const b of document.querySelectorAll('[data-play]')) b.classList.toggle('on', b.dataset.play === key);
+  $('name').textContent = d.name;
+  $('hint').textContent = 'Next: ' + DEMOS[order[(order.indexOf(key) + 1) % order.length]].ask;
+  log.textContent = '';
+  log.append(el('div', 'you', d.ask));
+  const box = el('details'), sum = el('summary'), list = el('ul'), work = el('div', 'work'), spin = el('i', '', '⠿'), what = el('span', '', 'Thinking');
+  box.open = true; box.append(sum, list); work.append(spin, what);
+  let f = 0; const t = setInterval(() => { if (!quiet) spin.textContent = '⠋⠙⠹⠸⠼⠴⠦⠧⠇⠏'[f++ % 10]; }, 110);
+  log.append(work);
+  await wait(800);
+  for (const [i, [verb, thing]] of d.steps.entries()) {
+    if (gone()) return clearInterval(t);
+    if (!i) work.before(box);
+    const li = el('li'); li.append(el('b', '', verb), el('code', '', thing)); list.append(li);
+    sum.textContent = (i + 1) + (i ? ' steps' : ' step'); what.textContent = verb;
+    await wait(850);
+  }
+  clearInterval(t); if (gone()) return;
+  box.open = false; work.remove();
+  const p = el('p'); log.append(p);
+  for (const word of d.say.split(' ')) { if (gone()) return; p.append(word + ' '); if (!quiet) await wait(32); }
+  log.scrollTop = log.scrollHeight;
+}
+for (const b of document.querySelectorAll('[data-play]')) b.onclick = () => play(b.dataset.play);
+$('next').onclick = () => play(order[(order.indexOf(now) + 1) % order.length]);
+
+play('todo');
+
+/*2.2*/
+/* Caveman switch */
+const LONG = "Great question! There are a few common reasons a PC can feel slow right after starting up. Usually it comes down to having too many apps that open automatically when Windows starts. To check this, you can open Task Manager by pressing Ctrl+Shift+Esc, then go to the Startup apps tab, and turn off anything you don't need. Let me know if you'd like me to take a closer look!";
+const SHORT = 'Too many startup apps. Ctrl+Shift+Esc, Startup apps, turn off what you don\'t need.';
+const cave = on => { $('caveSwitch').setAttribute('aria-checked', on); $('caveText').textContent = on ? SHORT : LONG; $('caveCount').textContent = (on ? SHORT : LONG).split(' ').length + ' words'; };
+cave(false); $('caveSwitch').onclick = () => cave($('caveSwitch').getAttribute('aria-checked') !== 'true');
+/*/2.2*/
+
+/* Light up the section you are in */
+const links = [...document.querySelectorAll('#rail a[href^="#"]')];
+const spy = new IntersectionObserver(list => { for (const e of list) if (e.isIntersecting) for (const a of links) a.classList.toggle('on', a.hash === '#' + e.target.id); }, { rootMargin: '-45% 0px -50% 0px' });
+for (const s of document.querySelectorAll('section')) spy.observe(s);
+</script>
+</body>
+</html>
